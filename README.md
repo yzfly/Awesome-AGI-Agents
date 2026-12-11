@@ -87,6 +87,7 @@ Agents (智能体) 精选资源合集，持续更新中
 |[OpenGCUA](https://github.com/Tongyi-MAI/OpenGCUA)|![GitHub Repo stars](https://badgen.net/github/stars/Tongyi-MAI/OpenGCUA)|通义实验室开放的通用 Computer-Use Agent 研究栈（Apache-2.0，2026-10 研究预览）：把 GUI 操作写成代码并与辅助功能树、应用 API、Shell 组合，附 OSWorld 集成示例、8 个前沿模型评测轨迹与跨设备 SDK。|
 |[AlphaSift](https://github.com/ZhuLinsen/alphasift)|![GitHub Repo stars](https://badgen.net/github/stars/ZhuLinsen/alphasift)|开源（Apache-2.0）AI Agent 驱动的多市场量化选股与公开实证雷达（A股 / 美股 / 港股 / 日股 / 韩股 / 台股 / 印股 7 大市场）。核心由无状态 CLI / 本地 Web UI 工作台 / STDIO MCP Server（13 只读工具 + 4 项资源）与 Agent Skill 构成（默认零 LLM token 消耗，按需 BYOK 策略工坊），自带真实收盘价 T+1/T+5/T+10 公开模拟跟踪与防未来数据泄露 Purged Walk-Forward 回放检验（[在线看板](https://alphasift.zhulinsen.tech/)）。|
 |[AppuBot](https://github.com/sarthakguptadev/AppuBot)|![GitHub Repo stars](https://badgen.net/github/stars/sarthakguptadev/AppuBot)|开源（Apache-2.0）桌面应用，在你自己的电脑上组建一支 AI 机器人团队：每个机器人有各自的职责、记忆和技能，可以互相交接任务、按计划定时执行，并直接在你电脑上的真实应用和文件中工作，重要操作需经你确认。使用你已有的 Claude Code、Codex、Cursor、Grok、GitHub Copilot 或 OpenCode 账号，支持 macOS、Windows 和 Linux。|
+|[Bello](https://github.com/Makson179/Bello)|![GitHub Repo stars](https://badgen.net/github/stars/Makson179/Bello)|命令行编码 Agent harness（Python，MIT）：在编码 Agent 之外可选启用运行时监督者、完成度审查者和对抗者三个角色，每个角色单独配置模型与推理强度，并可用本地小模型在编码 Agent 读取前精简工具输出。|
 
 
 ## 前沿项目
