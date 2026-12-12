@@ -128,6 +128,7 @@ Agents (智能体) 精选资源合集，持续更新中
 |[Letta](https://github.com/letta-ai/letta)|![GitHub Repo stars](https://badgen.net/github/stars/letta-ai/letta)|Letta (formerly MemGPT) is a framework for creating stateful LLM agents.|原 MemGPT，专注于具备长期记忆的有状态 Agent，让智能体在跨会话中持续学习与保留上下文。|
 |[Aeon](https://github.com/aeonfun/aeon)|![GitHub Repo stars](https://badgen.net/github/stars/aeonfun/aeon)|The most autonomous agent framework - skills as Markdown files, scheduled on GitHub Actions with no approval loops, self-heals broken skills, and dispatches each skill to one of six model harnesses.|完全自主的 Agent 框架，技能即 Markdown 文件，通过 cron 定时在 GitHub Actions 上无人值守运行，可自我修复损坏的技能，支持 Claude、Grok、Codex、Pi、Vibe、Kimi 六种模型。|
 |[Aident Loadout](https://github.com/Aident-AI/aident-skill)|![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill)|Connect AI agents to work apps through a hosted MCP service, CLI and Skill.|[官网](https://aident.ai) 在不同 Agent 中复用已授权的应用连接，并提供凭据管理和操作审计；仓库为 MIT 接入技能与配置，托管能力单独计费。|
+|[Rush](https://github.com/phnx-labs/rush-mcp)|![GitHub Repo stars](https://badgen.net/github/stars/phnx-labs/rush-mcp)|Platform for building your own agents and running them in the cloud, through an API, a remote MCP server or a console.|[官网](https://getrush.ai) 企业在 Rush 上构建自己的 Agent（自己的规则、账号和连接的工具），每次运行都在独立的云端环境中完成，返回带检查的 Pull Request、报告或文件，并记录每次运行的过程和费用；仓库为 Claude Code、Codex、Cursor、Gemini CLI 的插件与 MCP 配置，托管平台单独计费（有免费额度）。|
 
 ## Curated List
 |名称|Stars|简介|备注|
