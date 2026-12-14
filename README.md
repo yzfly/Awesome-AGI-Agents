@@ -128,6 +128,7 @@ Agents (智能体) 精选资源合集，持续更新中
 |[Letta](https://github.com/letta-ai/letta)|![GitHub Repo stars](https://badgen.net/github/stars/letta-ai/letta)|Letta (formerly MemGPT) is a framework for creating stateful LLM agents.|原 MemGPT，专注于具备长期记忆的有状态 Agent，让智能体在跨会话中持续学习与保留上下文。|
 |[Aeon](https://github.com/aeonfun/aeon)|![GitHub Repo stars](https://badgen.net/github/stars/aeonfun/aeon)|The most autonomous agent framework - skills as Markdown files, scheduled on GitHub Actions with no approval loops, self-heals broken skills, and dispatches each skill to one of six model harnesses.|完全自主的 Agent 框架，技能即 Markdown 文件，通过 cron 定时在 GitHub Actions 上无人值守运行，可自我修复损坏的技能，支持 Claude、Grok、Codex、Pi、Vibe、Kimi 六种模型。|
 |[Aident Loadout](https://github.com/Aident-AI/aident-skill)|![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill)|Connect AI agents to work apps through a hosted MCP service, CLI and Skill.|[官网](https://aident.ai) 在不同 Agent 中复用已授权的应用连接，并提供凭据管理和操作审计；仓库为 MIT 接入技能与配置，托管能力单独计费。|
+|[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)|![GitHub Repo stars](https://badgen.net/github/stars/healthvietnam/healthvietnam.com)|5 clinical & nutrition SKILL.md skills + zero-auth Remote MCP (`https://healthvietnam.com/mcp`) + 16 WHO Asia-Pacific clinical calculators.|[官网](https://healthvietnam.com/zh) CC BY 4.0 开源健康目录与技能包：包含 5 个可安装临床/营养 `SKILL.md`、零鉴权远程 MCP（5 个只读临床工具/13 个计算器）、16 个浏览器端隐私计算器及 15 种语言健康参考指南（8 个实时站点版本 + 7 个网关语言）。|
 
 ## Curated List
 |名称|Stars|简介|备注|
