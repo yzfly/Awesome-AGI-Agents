@@ -39,6 +39,9 @@ Agents (智能体) 精选资源合集，持续更新中
 |[PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878)|首个评测 LLM 多 agent 提示词写作的 benchmark。10 种拓扑，110 个场景，测 LLM 能不能把上下文片段分配给对的 subagent。33 个商业模型的平均通过率只有 17.2%。|[GitHub 开源地址](https://github.com/WhymustIhaveaname/PerspectiveGap) · [Hugging Face](https://huggingface.co/datasets/sun1245/PerspectiveGap)|
 |[SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents](https://arxiv.org/abs/2610.21082)|评测科研 agent 在关键节点上像 Principal Investigator 一样做判断的能力。248 道题来自 6 个月真实研究中资深研究者对 LLM agent 的纠正，覆盖 26 个项目、6 个学科。5 个前沿模型里有 4 个正确率低于瞎蒙，最好的那一个也只有 63.5%，而无领域背景知识的人类轻松达到 73.4%。|[GitHub 开源地址](https://github.com/AutoResearch-Factory/SciPIvot) · [Hugging Face](https://huggingface.co/datasets/sun1245/SciPIvot)|
 |[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)|多 agent 符号回归（symbolic regression）。精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题。有望解决此前符号回归（1）只有公式没有洞见（2）过拟合数据点，抗噪声和外插能力差，的问题。在 [autosr.app](https://autosr.app) 上开放给大家免费试用。|[GitHub 开源地址](https://github.com/AutoResearch-Factory/AutoSR)|
+|[AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)|用 LLM 多 agent 方法自动挖掘因子（alpha）。在 WorldQuant BRAIN 上提交的 60 次中，拿到了 17 个 SPECTACULAR，Fitness 最高 9.50，Sharpe 最高 3.48。|[GitHub 开源地址](https://github.com/AutoResearch-Factory/AgonAlpha)|
+|[AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607)|从自然语言描述出发，自动设计、实现并验证经典数值 PDE 求解器。在 CodePDE 的 5 道题上误差全部最低，比 CodePDE 方法和 FNO 低约 6 个数量级。|[GitHub 开源地址](https://github.com/Daviddjddu/Autonumerics)|
+|[OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918)|从自然语言描述出发，自动建模并求解优化问题。在 NLP4LP 上准确率 88.1%（此前最好 71.6%），在 Optibench 上 82.3%。|-|
 
 
 ## 2024-2026 重要项目
