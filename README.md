@@ -128,6 +128,7 @@ Agents (智能体) 精选资源合集，持续更新中
 |[Letta](https://github.com/letta-ai/letta)|![GitHub Repo stars](https://badgen.net/github/stars/letta-ai/letta)|Letta (formerly MemGPT) is a framework for creating stateful LLM agents.|原 MemGPT，专注于具备长期记忆的有状态 Agent，让智能体在跨会话中持续学习与保留上下文。|
 |[Aeon](https://github.com/aeonfun/aeon)|![GitHub Repo stars](https://badgen.net/github/stars/aeonfun/aeon)|The most autonomous agent framework - skills as Markdown files, scheduled on GitHub Actions with no approval loops, self-heals broken skills, and dispatches each skill to one of six model harnesses.|完全自主的 Agent 框架，技能即 Markdown 文件，通过 cron 定时在 GitHub Actions 上无人值守运行，可自我修复损坏的技能，支持 Claude、Grok、Codex、Pi、Vibe、Kimi 六种模型。|
 |[Aident Loadout](https://github.com/Aident-AI/aident-skill)|![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill)|Connect AI agents to work apps through a hosted MCP service, CLI and Skill.|[官网](https://aident.ai) 在不同 Agent 中复用已授权的应用连接，并提供凭据管理和操作审计；仓库为 MIT 接入技能与配置，托管能力单独计费。|
+|[SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp)|![GitHub Repo stars](https://badgen.net/github/stars/Pocketaigc/seedtopic-mcp)|Zero-dependency Python 3.10+ stdio MCP server (7 tools, MIT) for subreddit rule prechecks, deletion-risk advisories, and idempotent Reddit community publishing.|[官网](https://seedtopic.com/en/home) 提供免费实时 Reddit 品牌诊断与 OpenAPI 3.1 REST API；仓库为 MIT 开源 MCP 客户端（v0.1.0，支持 uvx 一行运行），托管执行按次积分计费（48h/7d/14d/30d 登出态留存核验与自动退分）。|
 
 ## Curated List
 |名称|Stars|简介|备注|
