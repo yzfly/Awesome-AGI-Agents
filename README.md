@@ -135,6 +135,7 @@ Agents (智能体) 精选资源合集，持续更新中
 |[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)|![GitHub Repo stars](https://badgen.net/github/stars/e2b-dev/awesome-ai-agents)|A list of AI autonomous agents. |基于 LLM 的 agents 精选资源.|
 |[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)|![GitHub Repo stars](https://badgen.net/github/stars/Shubhamsaboo/awesome-llm-apps)|Collection of awesome LLM apps with AI Agents and RAG.|大量带 AI Agent 与 RAG 的实战应用示例合集，覆盖多种模型与框架，实操性强。|
 |[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)|![GitHub Repo stars](https://badgen.net/github/stars/punkpeye/awesome-mcp-servers)|A collection of MCP servers.|MCP(Model Context Protocol)服务器精选合集，是为 Agent 接入外部工具/数据源的重要资源导航。|
+|[awesome-mcp-servers (open-lists)](https://github.com/open-lists/awesome-mcp-servers)|![GitHub Repo stars](https://badgen.net/github/stars/open-lists/awesome-mcp-servers)|Open-source MCP servers grouped by what they give an AI client access to.|按 AI 客户端能访问的资源分组的开源 MCP 服务器精选列表，规模小、逐条筛选，可与上面的大型目录互补。|
 
 ## Star History
 
