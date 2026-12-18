@@ -88,6 +88,7 @@ Agents (智能体) 精选资源合集，持续更新中
 |[AlphaSift](https://github.com/ZhuLinsen/alphasift)|![GitHub Repo stars](https://badgen.net/github/stars/ZhuLinsen/alphasift)|开源（Apache-2.0）AI Agent 驱动的多市场量化选股与公开实证雷达（A股 / 美股 / 港股 / 日股 / 韩股 / 台股 / 印股 7 大市场）。核心由无状态 CLI / 本地 Web UI 工作台 / STDIO MCP Server（13 只读工具 + 4 项资源）与 Agent Skill 构成（默认零 LLM token 消耗，按需 BYOK 策略工坊），自带真实收盘价 T+1/T+5/T+10 公开模拟跟踪与防未来数据泄露 Purged Walk-Forward 回放检验（[在线看板](https://alphasift.zhulinsen.tech/)）。|
 |[AppuBot](https://github.com/sarthakguptadev/AppuBot)|![GitHub Repo stars](https://badgen.net/github/stars/sarthakguptadev/AppuBot)|开源（Apache-2.0）桌面应用，在你自己的电脑上组建一支 AI 机器人团队：每个机器人有各自的职责、记忆和技能，可以互相交接任务、按计划定时执行，并直接在你电脑上的真实应用和文件中工作，重要操作需经你确认。使用你已有的 Claude Code、Codex、Cursor、Grok、GitHub Copilot 或 OpenCode 账号，支持 macOS、Windows 和 Linux。|
 |[Bello](https://github.com/Makson179/Bello)|![GitHub Repo stars](https://badgen.net/github/stars/Makson179/Bello)|命令行编码 Agent harness（Python，MIT）：在编码 Agent 之外可选启用运行时监督者、完成度审查者和对抗者三个角色，每个角色单独配置模型与推理强度，并可用本地小模型在编码 Agent 读取前精简工具输出。|
+|[Praxi-Bot](https://github.com/emreocell/Praxi-Bot)|![GitHub Repo stars](https://badgen.net/github/stars/emreocell/Praxi-Bot)|开源（Apache-2.0）、本地优先的 AI Agent 平台，使用 Rust 和 Tauri 构建。用户创建机器人，为每个机器人选择模型和权限级别，并通过 Windows 桌面应用、`bot` 命令行或 Telegram 与它们对话。机器人可以读写文件、运行命令、操作浏览器和桌面应用，本地 Rust 守护进程会在执行前按权限检查每个操作。支持云端 API、本地模型（Ollama、LM Studio）和 MCP 服务器，无需账号，设计上不含遥测。|
 
 
 ## 前沿项目
