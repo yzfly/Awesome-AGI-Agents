@@ -128,6 +128,7 @@ Agents (智能体) 精选资源合集，持续更新中
 |[Letta](https://github.com/letta-ai/letta)|![GitHub Repo stars](https://badgen.net/github/stars/letta-ai/letta)|Letta (formerly MemGPT) is a framework for creating stateful LLM agents.|原 MemGPT，专注于具备长期记忆的有状态 Agent，让智能体在跨会话中持续学习与保留上下文。|
 |[Aeon](https://github.com/aeonfun/aeon)|![GitHub Repo stars](https://badgen.net/github/stars/aeonfun/aeon)|The most autonomous agent framework - skills as Markdown files, scheduled on GitHub Actions with no approval loops, self-heals broken skills, and dispatches each skill to one of six model harnesses.|完全自主的 Agent 框架，技能即 Markdown 文件，通过 cron 定时在 GitHub Actions 上无人值守运行，可自我修复损坏的技能，支持 Claude、Grok、Codex、Pi、Vibe、Kimi 六种模型。|
 |[Aident Loadout](https://github.com/Aident-AI/aident-skill)|![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill)|Connect AI agents to work apps through a hosted MCP service, CLI and Skill.|[官网](https://aident.ai) 在不同 Agent 中复用已授权的应用连接，并提供凭据管理和操作审计；仓库为 MIT 接入技能与配置，托管能力单独计费。|
+|[traxy](https://github.com/traxy-ai/traxy-plugin)|![GitHub Repo stars](https://badgen.net/github/stars/traxy-ai/traxy-plugin)|AI GTM engine for B2B teams with a remote OAuth MCP server (https://api.traxy.ai/api/v1/mcp) and reusable agent skills for B2B lead discovery, ICP prospecting, and LinkedIn and email outbound.|[官网](https://traxy.ai) 面向 B2B 团队的 AI GTM 引擎，提供远程 OAuth MCP 服务器和开源 MIT 技能插件，支持 AI Agent 发现 B2B 潜在客户、ICP 评分及人工审核后的 LinkedIn 和邮件触达。|
 
 ## Curated List
 |名称|Stars|简介|备注|
