@@ -1,3 +1,4 @@
+
 # Awesome-AGI-Agents
 
 Agents (智能体) 精选资源合集，持续更新中
@@ -108,6 +109,7 @@ Agents (智能体) 精选资源合集，持续更新中
 |[goose](https://github.com/aaif-goose/goose)|![GitHub Repo stars](https://badgen.net/github/stars/aaif-goose/goose)|An open source, extensible AI agent that goes beyond code suggestions.|Block(Square 母公司)开源的本地可扩展 AI Agent，支持 MCP，可自动构建、执行和调试任务。|
 |[DeerFlow](https://github.com/bytedance/deer-flow)|![GitHub Repo stars](https://badgen.net/github/stars/bytedance/deer-flow)|A community-driven Deep Research framework.|字节跳动开源的深度研究 Agent 框架，基于 LangGraph，结合搜索、爬取与代码执行完成自动化研究报告。|
 |[Suna](https://github.com/kortix-ai/CompanyOS)|![GitHub Repo stars](https://badgen.net/github/stars/kortix-ai/CompanyOS)|Open source generalist AI agent.|开源通用型 AI Agent（对标 Manus），可自主浏览网页、执行命令、操作文件完成真实世界任务。|
+| [superblood](https://github.com/yanstd888/superblood) | ![GitHub Repo stars](https://img.shields.io/github/stars/yanstd888/superblood) | 用 Blood 编写的 pre-alpha 编码智能体 harness：每任务作用域锁定、密钥脱敏、配额感知与 429 回退、Telegram 监督，MIT 许可 | 维护者自荐；暂不适合真实 API 密钥 |
 
 
 ## Agents 开发平台
